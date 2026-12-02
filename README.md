@@ -60,8 +60,6 @@ A porcentagem apresentada como “relevante” é calculada pela interface como 
 
 ## Estrutura do projeto
 
-Estrutura real após a reorganização:
-
 ```text
 recommendation-diversity-niche/
 ├── README.md
